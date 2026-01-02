@@ -195,7 +195,3 @@ drop trigger emi_payment;
 
 
 -- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-select c.*, l.*,d.*
-from customers c
-left join loans l on  c.customer_id = l.customer_id
-left join deposits d on c.customer_id = d.customer_id;
